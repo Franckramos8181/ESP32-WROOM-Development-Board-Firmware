@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-A custom ESP32-WROOM-32 Development Board designed in KiCad 10 to support firmware development, debugging, and embedded hardware prototyping.
+A custom ESP32-WROOM-32 Development Board designed in KiCad 10 for embedded system development, firmware programming, debugging, and hardware prototyping.
 
 The board integrates USB Type-C connectivity, CH340C USB-to-UART programming, AMS1117-3.3V power regulation, automatic programming circuitry, GPIO breakout headers, and onboard user controls.
 
@@ -15,11 +15,11 @@ This project demonstrates the complete PCB design workflow from schematic captur
 | Parameter           | Value                    |
 | ------------------- | ------------------------ |
 | PCB Software        | KiCad 10                 |
-| PCB Size            | 52 mm × 29 mm            |
+| PCB Dimensions      | 52 mm × 29 mm            |
 | Layer Count         | 2 Layers                 |
 | Microcontroller     | ESP32-WROOM-32           |
 | USB Interface       | USB Type-C               |
-| USB-UART IC         | CH340C                   |
+| USB-UART Interface  | CH340C                   |
 | Voltage Regulator   | AMS1117-3.3              |
 | Programming Support | Auto Programming Circuit |
 | Design Verification | ERC Passed, DRC Passed   |
@@ -28,19 +28,18 @@ This project demonstrates the complete PCB design workflow from schematic captur
 
 ## Hardware Architecture
 
+```text
 USB Type-C (5V Input)
-
-↓
-
-AMS1117-3.3V Regulator
-
-↓
-
-ESP32-WROOM-32
-
-↓
-
-GPIO Headers / User Interface
+          │
+          ▼
+ AMS1117-3.3 Regulator
+          │
+          ▼
+     ESP32-WROOM-32
+          │
+          ▼
+ GPIO Headers & User Interface
+```
 
 ---
 
@@ -50,62 +49,84 @@ GPIO Headers / User Interface
 * USB Type-C Connectivity
 * CH340C USB-to-UART Interface
 * Automatic Programming Circuit
-* EN (Reset) Button
-* BOOT (IO0) Button
+* EN (Reset) Push Button
+* BOOT (IO0) Push Button
 * GPIO Breakout Headers
 * Onboard Power LED
 * 2-Layer PCB Layout
-* ERC Verified
-* DRC Verified
-* Gerber Package Generated
-* BOM Generated
+* Ground Copper Pour
+* ERC Verification
+* DRC Verification
+* Gerber Generation
+* BOM Generation
 
 ---
 
-## PCB Layout
+# PCB Layout
 
-### Top Layer
+## Top Layer
 
-TOP_VIEW.png
-
-### Bottom Layer
-
-BOTTOM_VIEW.png
-
-### Complete PCB View
-
-FINAL_VIEW.png
+![Top View](TOP_VIEW.png)
 
 ---
 
-## 3D Visualization
+## Bottom Layer
 
-### Front View
+![Bottom View](BOTTOM_VIEW.png)
 
-3D_FRONT_VIEW.png
+---
 
-### Back View
+## Complete PCB View
 
-3D_BACK_VIEW.png
+![Final View](FINAL_VIEW.png)
+
+---
+
+# 3D Visualization
+
+## Front View
+
+![3D Front View](3D_FRONT_VIEW.png)
+
+---
+
+## Back View
+
+![3D Back View](3D_BACK_VIEW.png)
 
 ---
 
 ## Schematic
 
-Project schematic is included in:
+The complete schematic is available in:
 
-SCHEMATIC_ESP32_WROOM_BOARD.pdf
+**SCHEMATIC_ESP32_WROOM_BOARD.pdf**
+
+---
+
+## Major Components
+
+* ESP32-WROOM-32
+* CH340C USB-UART Converter
+* AMS1117-3.3 Voltage Regulator
+* USB Type-C Connector
+* SS8050 Transistors
+* Push Buttons
+* LEDs
+* Resistors
+* Capacitors
+* GPIO Headers
 
 ---
 
 ## Manufacturing Outputs
 
-Included Files:
+Included manufacturing files:
 
 * Gerber Package
 * Drill Files
 * Bill of Materials (BOM)
-* KiCad Source Files
+* KiCad Project Files
 * ERC Report
 * DRC Report
 
@@ -116,12 +137,14 @@ Included Files:
 ### Electrical Rule Check (ERC)
 
 * ERC Performed
-* All major schematic issues resolved
+* Major schematic issues resolved
+* Final schematic verified
 
 ### Design Rule Check (DRC)
 
 * DRC Performed
-* Final Design Passed DRC Verification
+* Design verified successfully
+* Final PCB passed DRC checks
 
 ---
 
@@ -132,9 +155,9 @@ Included Files:
 * Schematic Capture
 * PCB Layout Design
 * Component Placement
-* Routing Optimization
+* Signal Routing
 * Ground Copper Pour
-* Design Verification
+* Design Rule Verification
 
 ### Hardware Design
 
@@ -147,7 +170,7 @@ Included Files:
 
 * Gerber Generation
 * BOM Generation
-* Manufacturing Output Preparation
+* Production Output Preparation
 
 ---
 
@@ -164,17 +187,17 @@ Included Files:
 
 ## Future Improvements
 
-* PCB Fabrication and Assembly
-* Hardware Validation Testing
-* Functional Bring-Up
-* Performance Optimization
-* Revision 2 Hardware Updates
+* PCB Fabrication
+* Hardware Assembly
+* Functional Validation
+* Performance Testing
+* Revision 2 Hardware Improvements
 
 ---
 
 ## Author
 
-Moksh Prajapati
+**Moksh Prajapati**
 
 Electronics Engineering Student
 
