@@ -1,0 +1,18 @@
+ERC report (2026-06-09T14:46:48, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[lib_symbol_mismatch]: Symbol 'SS8050' doesn't match copy in library 'Transistor_BJT'
+    ; warning
+    @(5400 mils, 6400 mils): Symbol Q2 [SS8050]
+[lib_symbol_mismatch]: Symbol 'Conn_01x15_Pin' doesn't match copy in library 'Connector'
+    ; warning
+    @(8950 mils, 5450 mils): Symbol J2 [Conn_01x15_Pin]
+
+ ** ERC messages: 2  Errors 0  Warnings 2
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
